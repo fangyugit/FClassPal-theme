@@ -1,6 +1,6 @@
 /* ============================================================
- * FClassPal 主题包 · DS鲸鱼娘（whale）
- * DeepSeek 鲸鱼娘：海蓝与白色的科技感配色。
+ * FClassPal 主题包 · 大肥鱼（whale）
+ * DeepSeek 蓝色大肥鱼：Q 版玩偶与立绘贴纸，海蓝与白色的科技感配色。
  * ------------------------------------------------------------
  * 打包规范见仓库 SPEC.md。本文件由本体 renderer/style.css 的对应主题段
  * 剥离而来，选择器一律以 body.theme-whale 开头，装进应用后即插即用。
@@ -23,11 +23,11 @@ body.theme-whale .t-enter{ animation-name: t-in-whale; }
 body.theme-whale .panel, body.theme-whale .modal-card, body.theme-whale .ctx-menu{ animation: t-panel-whale var(--t-dur-mid) var(--t-ease) backwards; transform-origin: top center; }
 body.theme-whale .toast{ animation: t-toast-whale var(--t-dur-mid) var(--t-ease) backwards; }
 body.theme-whale{
-  /* ※ DS鲸鱼娘 / 玉桂狗是"角色扮演主题"：**配色不跟壁纸走**。
+  /* ※ 大肥鱼 / 玉桂狗是"角色扮演主题"：**配色不跟壁纸走**。
    *   在 body 上直接覆盖配色中枢的 --md3-* 角色（body 比 :root 更靠近后代，
    *   自己的声明赢过从 html 继承的值）→ 凡引用这些角色的规则（state layer、
-   *   滑块、焦点环、滚动条）全部自动变成DS鲸鱼娘色，Monet 取不到它们头上。
-   *   v2.0 只重定义了 --t-accent，结果壁纸一偏色 DS鲸鱼娘 就不粉了——
+   *   滑块、焦点环、滚动条）全部自动变成大肥鱼色，Monet 取不到它们头上。
+   *   v2.0 只重定义了 --t-accent，结果壁纸一偏色 大肥鱼 就不粉了——
    *   用户反馈"看不出角色元素"的真凶就是这个。 */
   --md3-primary: #3E6FD8;            --md3-primary-rgb: 62 111 216;
   --md3-on-primary: #ffffff;         --md3-on-primary-rgb: 255 255 255;
@@ -97,7 +97,7 @@ rgb(250 245 251 / calc(0.38 + 0.62 * var(--glass-alpha))) 55%,
   background: var(--t-veil);
   box-shadow: var(--t-veil-shadow);
 }
-/* 标题栏 + 右上角 DS鲸鱼娘 头像——v2.5.0 起用**真实角色素材**（renderer/theme/<主题>/ 下 PNG，_themestick.py 产出），
+/* 标题栏 + 右上角 大肥鱼 头像——v2.5.0 起用**真实角色素材**（renderer/theme/<主题>/ 下 PNG，_themestick.py 产出），
  * 想换官方图直接改 url(...)，：用户点名"找 kitty 图片裁剪加进来构成元素"。 */
 body.theme-whale .titlebar{ border-bottom: 2px dotted #BCCDF0; box-shadow: none; padding: 13px 16px; }
 body.theme-whale .titlebar::after{
@@ -106,7 +106,7 @@ body.theme-whale .titlebar::after{
   background-image: url("assets/whale-head.png");
   filter: drop-shadow(0 2px 4px rgb(62 111 216 / 0.30));
 }
-/* 主区右下角的 DS鲸鱼娘 挥手贴纸：盖在玻璃层上（z-index 1 = veil 同层、树序在后），
+/* 主区右下角的 大肥鱼 挥手贴纸：盖在玻璃层上（z-index 1 = veil 同层、树序在后），
  * 内容卡片(z-index 2)之下；空区可见、被卡片压住时不挡内容。 */
 body.theme-whale .widget::after{
   content: ""; position: absolute; right: 10px; bottom: 42px; width: 74px; height: 88px;
@@ -207,7 +207,7 @@ body.theme-whale .row input[type="text"], body.theme-whale .row select, body.the
 body.theme-whale .row input[type="text"]:focus, body.theme-whale .row select:focus, body.theme-whale .field input:focus, body.theme-whale .field select:focus{ border-color: #3E6FD8; box-shadow: 0 0 0 4px #E2EBFB; }
 body.theme-whale .icon-preview{ border-radius: var(--t-r-ctl); background: #FAFCFF; border-color: #BCCDF0; }
 body.theme-whale .group-list li{ border-bottom: 2px dotted #BCCDF0; }
-/* 设置面板右下角：站姿 DS鲸鱼娘 水印（不挡内容，随面板圆角裁切） */
+/* 设置面板右下角：站姿 大肥鱼 水印（不挡内容，随面板圆角裁切） */
 body.theme-whale .panel::after{
   content: ""; position: absolute; right: 10px; bottom: 8px; width: 44px; height: 52px;
   background: url("assets/whale-full.png") no-repeat bottom right / contain;
@@ -235,9 +235,9 @@ body.theme-whale .seg-btn[aria-pressed="true"]{
   background: #3E6FD8; color: #fff; font-weight: 800; box-shadow: 0 3px 10px -3px rgb(62 111 216 / 0.6);
 }
 /* ---- v2.2 增补贴图位：更多真实裁剪图片元素（用户点名"加入更多 kitty 贴图"）----
- * 主区左下角奶瓶 DS鲸鱼娘（挂 .glass-veil::before——.widget::before 是已废弃的
- * 玻璃层挂点，测试有守卫断言）、USB 区左侧芭蕾 DS鲸鱼娘、设置面板左下芭蕾
- * DS鲸鱼娘、编辑弹窗右下挥手 DS鲸鱼娘。全部 pointer-events:none，不挡内容。 */
+ * 主区左下角奶瓶 大肥鱼（挂 .glass-veil::before——.widget::before 是已废弃的
+ * 玻璃层挂点，测试有守卫断言）、USB 区左侧芭蕾 大肥鱼、设置面板左下芭蕾
+ * 大肥鱼、编辑弹窗右下挥手 大肥鱼。全部 pointer-events:none，不挡内容。 */
 body.theme-whale .glass-veil::before{
   content: ""; position: absolute; left: 10px; bottom: 46px; width: 52px; height: 50px;
   background: url("assets/whale-wave.png") no-repeat center / contain;
@@ -263,8 +263,8 @@ body.theme-whale .modal-card::after{
   pointer-events: none; opacity: 0.9;
   filter: drop-shadow(0 2px 5px rgb(62 111 216 / 0.22));
 }
-/* v2.2.2 增补：右键菜单和服 DS鲸鱼娘（.ctx-menu 基础已是 fixed=已定位，贴纸直接锚定；
- * ※ 主题规则不得改写它的 position）+ 编辑弹窗左下坐姿 DS鲸鱼娘
+/* v2.2.2 增补：右键菜单和服 大肥鱼（.ctx-menu 基础已是 fixed=已定位，贴纸直接锚定；
+ * ※ 主题规则不得改写它的 position）+ 编辑弹窗左下坐姿 大肥鱼
  * （弹窗卡片基础是 static，relative 锚点已在上面给出）。 */
 body.theme-whale .ctx-menu{ overflow: hidden; }
 body.theme-whale .ctx-menu::after{
