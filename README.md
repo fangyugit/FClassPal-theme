@@ -34,7 +34,7 @@ FClassPal（[fangyugit/FClassPal](https://github.com/fangyugit/FClassPal)）的*
 | ling | 乐正绫 | `#D8433F` | 6 张 | 红发红瞳的热情系，正红与暖白 |
 | miku | 初音未来 | `#1FB5AA` | 6 张 | 葱绿双马尾，清爽的薄荷青配色 |
 | teto | 重音Teto | `#E0557F` | 6 张 | 粉色钻头双马尾，活泼的玫粉配色 |
-| whale | DS鲸鱼娘 | `#3E6FD8` | 6 张 | DeepSeek 鲸鱼娘：海蓝与白色的科技感配色 |
+| whale | 大肥鱼 | `#3E6FD8` | 6 张 | DeepSeek 蓝色大肥鱼：Q 版玩偶与立绘贴纸，海蓝与白色的科技感配色 |
 
 每一套都是**完整的自足设计系统**（形状 / 模糊 / 表面 / 强调色 / 动效全套 token +
 全部表面规则 + 贴纸装饰位），互相之间没有共底 —— 改一套不会牵动另一套。
